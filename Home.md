@@ -60,7 +60,7 @@ so we do not need to check the same method on nodes 5 and 6 because it is the sa
 for more information about Dijkstra's Algorithm go to: https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
 
 we took those methods for a runtime check on python , java and networkX library(python).
-the findings are: 
+the findings are: ![](https://github.com/koren508/ex3_oop/blob/master/runtimeFindings.png?raw=true)
 
 
 😎 Enjoy!
